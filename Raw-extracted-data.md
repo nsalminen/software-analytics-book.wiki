@@ -1,0 +1,3 @@
+### Understanding the impact of rapid releases on software quality -- The Case of Firefox
+
+...
